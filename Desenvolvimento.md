@@ -7,7 +7,7 @@
 ### Desenvolvido por: Ana & Gabriel
 ### Ferramentas:
 * Django
-* Postgres
+* PostgreSQL
 
 
 
