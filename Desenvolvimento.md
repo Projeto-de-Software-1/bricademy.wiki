@@ -1,9 +1,15 @@
-* Front-end
-  * Claiton
-  * Otávio
-* Back-end
-  * Ana
-  * Gabriel
+# Front-end
+### Desenvolvido por: Claiton & Otávio
+### Ferramentas:
+* Materialize CSS
+* Mapbox
 
-* Ferramentas:
+# Back-end
+### Desenvolvido por: Ana & Gabriel
+### Ferramentas:
+* Django
+* Postgres
 
+
+
+***
